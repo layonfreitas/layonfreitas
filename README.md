@@ -1,63 +1,107 @@
-# Olá, eu sou o Layon 👋
+<div align="center">
 
-**Estudante de desenvolvimento de sistemas.** Gosto de projetos que juntam **hardware, software e dados** para resolver problemas reais, de um sensor no corpo até imagens de satélite numa lavoura.
+# Olá, eu sou o Layon! 👋
 
-🏆 Vencedor da **Projete 2025** (Melhor Projeto, categoria Saúde e Bem-Estar) com o **StraightBack**
-🏆 **Prêmio Municipal de Inovação** na **Projete 2026** com o **CoffeeVision**
+**Técnico em Eletrônica com ênfase em Desenvolvimento de Sistemas**
 
-📍 Cachoeira de Minas · 💼 [LinkedIn](https://www.linkedin.com/in/layon-r-12379b3b1) · 📫 lyon.rub@gmail.com
+Eletrônica · Sistemas embarcados · Desenvolvimento de software · Internet das Coisas
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/layon-r-12379b3b1)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lyon.rub@gmail.com)
 
-## ⭐ Projetos em destaque
+📍 Cachoeira de Minas, MG — Brasil
 
-### ☕ [CoffeeVision](https://github.com/layonfreitas/CoffeeVision) — Projete 2026 🏆
-Plataforma para pequenos produtores de café acompanharem a saúde da lavoura. Une **diagnóstico de doenças por foto da folha** (YOLO/ONNX), **índices de vegetação via satélite** (Sentinel-2 + Google Earth Engine), **detecção de anomalias por z-score**, clima em tempo real e cadastro da lavoura no mapa, com painéis para produtor, agrônomo e cooperativa.
-`React` `Flask` `FastAPI` `MySQL` `Google Earth Engine` `YOLO` `Node.js` `Docker`
-
-### 🦴 [StraightBack](https://github.com/layonfreitas/StraightBack) — Projete 2025 🏆
-Dispositivo vestível que monitora a postura da cervical e da lombar e avisa com vibração quando a postura errada se prolonga. Usa dois sensores **MPU6050** com filtro **Madgwick** num **ESP32**, tem configuração de Wi-Fi por captive portal e um painel web com histórico.
-`C++` `ESP32` `Arduino` `Firebase` `Chart.js`
+</div>
 
 ---
 
-## 🔌 Outros projetos
+## Sobre mim
 
-| Projeto | O que é |
-|---|---|
-| [ProjetoIntegrado_2TRI](https://github.com/layonfreitas/ProjetoIntegrado_2TRI) | Sistema IoT de ponta a ponta: **STM32** lê um sensor, um app **C#** envia pela serial, uma API **Node.js** repassa a um classificador em **Python/scikit-learn** e um dashboard web mostra o resultado |
-| [ProjetoIntegrado](https://github.com/layonfreitas/ProjetoIntegrado) | Controle de presença em laboratório com **STM32** e display ST7735 controlado por 4 botões |
-| [LPR_2026](https://github.com/layonfreitas/LPR_2026) | Exercícios de Linguagem de Programação em **C++ e C#** |
+Gosto de desenvolver soluções que conectam o mundo físico ao digital, integrando eletrônica, programação e inteligência artificial para resolver problemas reais.
+
+Minha experiência com projetos envolve desde a programação de microcontroladores e a aquisição de dados de sensores até o desenvolvimento de APIs, aplicações web e sistemas de análise de dados.
+
+## Projetos em destaque
+
+### ☕ [CoffeeVision](https://github.com/layonfreitas/CoffeeVision)
+
+**Tecnologia aplicada à cafeicultura | Projete 2026**
+
+Plataforma de monitoramento da saúde das lavouras de café que combina imagens de satélite, inteligência artificial e informações meteorológicas para auxiliar produtores na tomada de decisão.
+
+- Monitoramento de índices de vegetação com Sentinel-2 e Google Earth Engine.
+- Identificação de doenças nas folhas com YOLO e ONNX.
+- Detecção de anomalias, mapas interativos e acompanhamento climático.
+
+**Tecnologias:** React · Flask · FastAPI · MySQL · Google Earth Engine · YOLO · Node.js · Docker
+
+🏆 **Prêmio Municipal de Inovação — Projete 2026**
+
+### 🦴 [StraightBack](https://github.com/layonfreitas/StraightBack)
+
+**Eletrônica vestível aplicada ao bem-estar | Projete 2025**
+
+Dispositivo vestível desenvolvido para monitorar a postura cervical e lombar em tempo real, utilizando sensores inerciais e alertas por vibração.
+
+- Aquisição de dados com dois sensores MPU6050.
+- Processamento dos dados com filtro Madgwick em um ESP32.
+- Painel web para acompanhamento do histórico de postura.
+
+**Tecnologias:** C++ · ESP32 · Arduino · Firebase · Chart.js
+
+🏆 **Melhor Projeto na categoria Saúde e Bem-Estar — Projete 2025**
 
 ---
 
-## 🧰 Tecnologias
+## Tecnologias e ferramentas
 
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+### Eletrônica e sistemas embarcados
 
-**Embarcados:** STM32 (CubeIDE/HAL), ESP32, Arduino, I²C/ADC/USB CDC, sensores inerciais
-**Dados e IA:** Google Earth Engine, Sentinel-2, YOLO/ONNX, scikit-learn, Weka
-**Web:** APIs REST, Leaflet, Chart.js, autenticação (Firebase, bcrypt)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+
+STM32CubeIDE · HAL · ADC · I²C · UART · USB CDC · Sensores e aquisição de dados
+
+### Linguagens de programação
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+### Desenvolvimento de software
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### Inteligência artificial e dados
+
+YOLO · ONNX · scikit-learn · Weka · Google Earth Engine · Sentinel-2
 
 ---
 
-## 📈 GitHub
+## Atividade no GitHub
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=layonfreitas&show_icons=true&hide_border=true&count_private=false)
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=layonfreitas&layout=compact&hide_border=true)
+<div align="center">
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=layonfreitas&show_icons=true&hide_border=true&count_private=false&locale=pt-br)
+
+![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=layonfreitas&layout=compact&hide_border=true&locale=pt-br)
+
+</div>
 
 ---
 
-Aberto a oportunidades de estágio e a conversas sobre projetos. Fale comigo! 🚀
+<div align="center">
+
+**Da eletrônica ao software: tecnologia para resolver problemas reais.**
+
+</div>
